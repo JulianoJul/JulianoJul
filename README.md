@@ -17,6 +17,8 @@ Data Operations, Automation, Practical Software Tools & Web Systems.
 | Project | Stack | Description |
 | --- | --- | --- |
 | [portfolio](https://github.com/JulianoJul/portfolio) | Astro, TypeScript, Tailwind CSS, MDX | Personal portfolio and case-study site deployed on Cloudflare Workers Static Assets. |
+| [baseaccess](https://github.com/JulianoJul/baseaccess) | Go, Wails, SQLite, Python, HTMX | 9-module administrative document-tracking desktop application with Python Excel ingestion, audit trails, and backups. |
+| [axion-store](https://github.com/JulianoJul/axion-store) | Python, Flask, SQLAlchemy, SQLite, Docker | E-commerce platform and Python analytics reporting suite with automated CSV/JSON exports and Docker ([live demo](https://axion-store.julianocardona.workers.dev)). |
 | [ats-cv](https://github.com/JulianoJul/ats-cv) | Python, Pydantic, Typst, python-docx | Single-source YAML resume pipeline generating validated ATS-friendly PDF and DOCX outputs. |
 | [homework-tui](https://github.com/JulianoJul/homework-tui) | Go, Bubble Tea | Gruvbox-themed terminal UI for organizing university tasks and study materials. |
 | [ipa-phonetics](https://github.com/JulianoJul/ipa-phonetics) | Python, Jinja2 | Offline American English IPA phonetics guide and reading practice toolkit with schema validation. |
